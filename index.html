@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Height of x</title>
+<meta name="description" content="Two fonts at the same size are not the same size. Measure real letters and see the decisions hiding inside every word.">
+<meta property="og:title" content="The Height of x">
+<meta property="og:description" content="Two fonts at the same size are not the same size. Measure real letters and see the decisions hiding inside every word.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/x-height-anatomy/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/x-height-anatomy/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E63946">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>The height of x</h1><canvas id="mg" role="img" aria-label="A word with its guide lines measured"></canvas><div class="fs" id="f1"></div><p id="mt" aria-live="polite" style="margin-top:14px;max-width:70ch"></p></header><section><h2>Same size, not the same size</h2><p>When you pick 16 points, you are not choosing how tall the letters are. You are choosing the size of an invisible box that they sit in, left over from blocks of metal. How much of the box a letter fills is up to the designer.</p><p>What your eye reads as size is mostly the lowercase, so mostly the height of the letter x. Slide to even that out.</p><input type="range" id="ev" min="0" max="100" value="0" aria-label="Even out the x-height"><div id="eq"></div></section><section class="y"><h2>Round letters cheat</h2><p>If an o were exactly as tall as an x, it would look too small. A curve touches the line at only one point, so your eye gives it less credit. Type designers push it a little past the line, top and bottom, and nobody notices. It is called overshoot. Here is the bottom of both letters, enlarged.</p><div class="fs" id="f2"></div><canvas id="ov" role="img" aria-label="Magnified baseline of x and o"></canvas><p id="ot" aria-live="polite" style="font-weight:700;margin-top:10px"></p></section><section class="w"><h2>You read the holes</h2><p>The closed spaces inside letters are called counters. They do half the work. Small print and road signs fail when counters fill in, so typefaces for hard conditions keep them wide open. Type a word.</p><input id="ci" value="good bakery" maxlength="22" aria-label="A word"><div class="fs" id="f3"></div><canvas id="cc" role="img" aria-label="Counters filled in"></canvas><p id="ct" aria-live="polite" style="font-weight:700"></p></section><section class="k"><h2>Now squint</h2><p>A capital i, a small L and a one. An r beside an n, against an m. In good light you can always tell. Take the light away.</p><input type="range" id="bl" min="0" max="100" value="35" aria-label="Blur"><div id="sq"></div><p style="margin-top:24px">No typeface wins everything. A large x-height is easier to read small, and duller to read large. A letter that is impossible to confuse can also be one that keeps interrupting you. Books want to be forgotten. Medicine labels want to be checked.</p></section>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
